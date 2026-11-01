@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "32.1",
+  "versionCode": 34,
+  "versionName": "33.0",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-tidy-apk/main/uwah-tidy.apk",
-  "note": "新版會更快提示：鍵盤每 3 分鐘內最多查一次更新（原本 30 分鐘）。"
+  "note": "字典加嚴：不確定就照實際聽到的寫，不再亂把聲音替換成字典詞（例如藍新金流）。"
 }
