@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "33.0",
+  "versionCode": 35,
+  "versionName": "34.0",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-tidy-apk/main/uwah-tidy.apk",
-  "note": "字典加嚴：不確定就照實際聽到的寫，不再亂把聲音替換成字典詞（例如藍新金流）。"
+  "note": "修正：講很短的話時，AI 偶爾自己編出字典裡的詞（例如藍新金流），現在會改用正確的那份。"
 }
