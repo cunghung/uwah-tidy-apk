@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "35.0",
+  "versionCode": 37,
+  "versionName": "36.0",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-tidy-apk/main/uwah-tidy.apk",
-  "note": "這個月 AI 費用到上限時，直接顯示「費用已達上限」，不會再一直等。"
+  "note": "首頁會顯示用的 AI 模型和每月上限，也會自動回報給 POS 的「AI 模型一覽」。"
 }
