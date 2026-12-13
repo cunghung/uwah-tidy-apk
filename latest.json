@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "37.0",
+  "versionCode": 39,
+  "versionName": "38.0",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-tidy-apk/main/uwah-tidy.apk",
-  "note": "不用再貼通行碼：手機用的 AI 會透過電腦自動回報給 POS 的「AI 模型一覽」。"
+  "note": "自動學習修好了：切去別的鍵盤改完字、切回來，它會自己記住你的改法，改 2 次就學會。"
 }
