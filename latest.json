@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "38.0",
+  "versionCode": 40,
+  "versionName": "39.0",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-tidy-apk/main/uwah-tidy.apk",
-  "note": "自動學習修好了：切去別的鍵盤改完字、切回來，它會自己記住你的改法，改 2 次就學會。"
+  "note": "修好了：講完話不會再多出「整理后：」這幾個字，也不會同一句出現兩次。"
 }
