@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "39.0",
+  "versionCode": 41,
+  "versionName": "40.0",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-tidy-apk/main/uwah-tidy.apk",
-  "note": "修好了：講完話不會再多出「整理后：」這幾個字，也不會同一句出現兩次。"
+  "note": "新增「📄 整段文字」：按「表情」就看得到。整段回覆先存好，要用時按一下，整段打出來。"
 }
