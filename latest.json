@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "40.0",
+  "versionCode": 42,
+  "versionName": "41.0",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-tidy-apk/main/uwah-tidy.apk",
-  "note": "新增「📄 整段文字」：按「表情」就看得到。整段回覆先存好，要用時按一下，整段打出來。"
+  "note": "換成比較會聽的 AI 模型，錯字會變少，等的時間約多 1 秒。「會費」不再被改成「匯費」。"
 }
